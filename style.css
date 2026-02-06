@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* #hidden{
+    border: 3px solid;
+    width: 100px;
+    height: 200px;
+    overflow: hidden;
+}  
+ 
+#scroll{
+    border: 3px solid;
+    width: 100px;
+    height: 200px;
+    overflow: scroll;
+}
+#auto{
+    border: 3px solid;
+    width: 100px;
+    height: 200px;
+    overflow: auto;
+}
+#visible{
+    border: 3px solid;
+    width: 100px;
+    height: 200px;
+    overflow: visible;
+} */
+/* #small{
+    border: 3px solid red;
+    height: 255px;
+    margin:5px;
+    
+} */
+.p{
+    border: 1px solid;
+    height: 200px;
+    width: 100px;
+    overflow: scroll ;
+    word-wrap: break-word;
+ }
+.p1{
+    border: 1px solid;
+    height: 200px;
+    width: 100px;
+    overflow: scroll ;
+    word-wrap: normal;
+    
+ }
+
+ form{
+    border: 1px solid;
+    width: 200px;
+    /* top: 50%; */
+    /* position: relative; */
+ }
+ img{
+     width: 200px;
+     height: 200px;
+    }
+    .p3{
+     float: left;
+    /* clear: both; */
+
+ }
+
+ /* exercive */
+ #bg-image{
+    /* align-content: center; */
+    color: white;
+    background-image: url("mountain-landscape.jpg");
+    /* background-repeat: repeat; */
+    background-attachment: scroll;
+    background-position:   center;
+    background-size: contain;
+    height: 350px;
+    width: 500px;
+    padding: 25px;
+    font-family: serif;
+    margin: auto;
+    box-shadow: 5px 5px 10px 10px rgb(209, 208, 208);
+
+ }
+ #bg-image>p{
+    padding-top: 15px;
+ }
+ #image p{
+    padding-top: 10px;
+ }
+ #image{
+    background-color: rgba(25, 100, 255, 0.2);
+    width: 160px;
+    height: 88px;
+    padding: 5px;
+    margin-top: 35px;
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12px;
+
+ }
+ .img{
+    /* border: white; */
+    background-color: white;
+    height: 400px;
+    padding: 80px;
+    /* text-shadow: 5px black; */
+
+ }
+ /* exercice2 */
+ .grande{
+    background-color: rgb(231, 226, 226);
+    height: 500px;
+    padding: 15px;
+
+ }
+ .grande1{
+    margin: auto;
+    height: 370px;
+    width: 350px;
+    background-color: white;
+    padding: 15px;
+
+ }
+ .grande2{
+    background-color: gray;
+    height: 150px;
+    position: relative;
+    padding: 5px;
+ }
+.button1{
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    color: white;
+    background-color: red;
+    border: none;
+}
+.button2{
+    color: white;
+    background-color: rgb(12, 151, 12);
+    border: none;
+}
+.small{
+    border: 2px rgb(63, 148, 228) solid;
+    height: 65px;
+    margin-top: 10px;
+    border-style: dashed;
+    padding: 5px;
+}
+.prix{
+    color: red;
+    font-weight: bolder;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.button3{
+    background-color: rgb(218, 204, 7);
+    border-radius: 5px;
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+    height: 40px;
+    width: 180px;
+    border: none;
+    padding-inline: 5px;
+    padding-block: 5px;
+}
+.init{
+    text-decoration: line-through;
+}
+/* exercice3 */
+.white{
+    height: 500px;
+    width: 800px;
+    background-color: white;
+    border: 3px solid;
+    border-color: rgb(212, 210, 210) ;
+    margin: auto;
+}
+.exo{
+    background-image: url("img/image2.png");
+    background-repeat: repeat-x;
+    height: 80px;
+    width: 250px;
+    background-position: bottom;
+    border: 2px  solid #eeea10;
+    background-size: 20px;
+    padding: 25px 10px;
+    /* float: left; */
+
+
+}
+.progress{
+    /* overflow: visible; */
+    /* word-wrap: normal; */
+    /* overflow-wrap:; */
+    height: 80px;
+    width: 150px;
+    border: 2px solid rgb(238, 234, 16);
+    background-image: url("img/pere_noel.png");
+    background-size: 50px;
+    background-repeat: no-repeat;
+    padding: 25px 10px;
+    background-position: bottom right;
+    
+
+}
+.energie{
+    background-image: url("img/etoile.png");
+    height: 80px;
+    width: 200px;
+    border: 2px solid rgb(238, 234, 16);
+    margin: 5px;
+    overflow: auto;
+    padding: 25px 10px;
+
+}
+aside {
+  width: 20%;
+  /* padding-left: 15px; */
+  margin-left:5px;
+  margin-bottom: 10px;
+  margin-top: 5px;
+  height: 470px;
+  float: left;
+  font-style: italic;
+  background-color: rgb(54, 189, 54);
+}
+.menu1{
+    float: left;
+
+}
+.noel{
+    height: 50px;
+    width: 70px;
+    background-color: rgb(228, 198, 29);
+    margin-top: 20px;
+    /* color: red; */
+}
+h4{
+    /* padding: 5px; */
+    color: red;
+}
+.arbre{
+    margin: 10px;
+    display: flex;
+    /* flex-direction: row; */
+    justify-content: space-between;
+}
+.progress h4{
+    width: 300px;
+
+}
+.exo p,.progress p{
+    padding-top: 15px
+}
+.energie1{
+    margin-bottom: 15px;
+}
+
+
+ 
